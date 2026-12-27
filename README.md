@@ -119,9 +119,11 @@ The **Indian Traffic Detection v2** dataset from Roboflow Universe was manually 
 
 ### Data Flow Diagram
 
-The diagram below shows the complete end-to-end pipeline from raw dataset ingestion to Streamlit demonstration:
+The diagram below shows the complete end to end pipeline from raw dataset ingestion to Streamlit demonstration:
 
-<img src="./assets/data_flow.png" alt="System Data Flow" width="350"/>
+<div align="center">
+<img src="./assets/data_flow.png" alt="System Data Flow" width="400"/>
+</div>
 
 **Pipeline stages:**
 
