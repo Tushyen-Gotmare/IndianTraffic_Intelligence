@@ -1,0 +1,54 @@
+# Project configuration for Indian Traffic Intelligence
+# All paths are relative to the project root.
+# Dataset settings reflect the actual manually downloaded dataset in data/raw/.
+
+paths:
+  project_root: "."
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  metadata: "data/metadata"
+  models: "models"
+  outputs: "outputs"
+  notebooks: "notebooks"
+
+# Dataset settings - verified against actual dataset in data/raw/
+dataset:
+  # Dataset already has train/valid/test splits (Roboflow export). No leakage risk.
+  has_predefined_splits: true
+  image_extensions: [".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff"]
+  label_extensions: [".txt"]
+  # Annotation format: YOLOv8 (class_id x_center y_center width height, normalized 0-1)
+  annotation_format: "yolo"
+  # Class mapping verified from data.yaml (indices must match exactly)
+  class_map:
+    0: "auto-rikshaw"
+    1: "bikes"
+    2: "bus"
+    3: "car"
+    4: "truck"
+  num_classes: 5
+
+# YOLO training settings
+training:
+  model: "yolov8n.pt"          # Nano model: lightweight, CPU-friendly for testing
+  epochs: 50
+  batch: 16
+  img_size: 640
+  patience: 10
+  device: "auto"               # "auto", "cpu", "0", etc.
+  workers: 2
+  augment: true
+  val_split: 0.2               # Used only if dataset has no predefined val split
+  test_split: 0.1              # Used only if dataset has no predefined test split
+  seed: 42
+
+# Inference settings
+inference:
+  conf_threshold: 0.25
+  iou_threshold: 0.45
+  max_det: 300
+
+# Visualization
+visualization:
+  max_samples_to_plot: 12
+  figure_dpi: 100
