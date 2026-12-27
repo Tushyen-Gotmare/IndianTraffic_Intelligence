@@ -7,6 +7,16 @@
 [![YOLOv8](https://img.shields.io/badge/YOLOv8-nano-green.svg)](https://github.com/ultralytics/ultralytics)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
+## 🖥️ Live Demo
+
+See the Streamlit demo in action:
+
+| Upload & Detection | Detection Statistics |
+|:---:|:---:|
+| ![Streamlit Demo - Upload & Detection](./assets/screenshot-2026-12-27-170100.png) | ![Streamlit Demo - Statistics](./assets/screenshot-2026-12-27-170145.png) |
+
+*Left: Upload a traffic image and view detections with bounding boxes, class labels, and confidence scores. Right: Detection statistics by class, inference time, and download button.*
+
 ---
 
 ##  Table of Contents
