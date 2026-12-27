@@ -117,6 +117,27 @@ The **Indian Traffic Detection v2** dataset from Roboflow Universe was manually 
 
 ##  System Architecture
 
+### Data Flow Diagram
+
+The diagram below shows the complete end-to-end pipeline from raw dataset ingestion to Streamlit demonstration:
+
+![System Data Flow](./assets/data_flow.png)
+
+**Pipeline stages:**
+
+| Stage | Component | Description |
+|---|---|---|
+| 1 | Dataset Ingestion | Inspect, validate, and quality-check annotated traffic images |
+| 2 | Baseline Detection | Measure out-of-the-box performance of COCO-pretrained YOLOv8n |
+| 3 | Fine-Tuning | Transfer learning on Indian traffic data using Ultralytics YOLO |
+| 4 | Evaluation | mAP@50, mAP@50–95, precision, recall, F1, per-class metrics |
+| 5 | Analysis | Research questions answered from measured results |
+| 6 | Streamlit Demo | Upload → detect → view statistics → download |
+
+---
+
+### Project Directory Structure
+
 ```
 indian-traffic-intelligence/
 ├── config.yaml              # Single source of truth (paths, classes, hyperparams)
@@ -142,22 +163,6 @@ indian-traffic-intelligence/
 ├── outputs/                 # Plots, results (gitignored)
 ├── README.md
 └── experiment_report.md
-```
-
-### Data Flow
-
-```
-data/raw/ (original dataset)
-    ↓ [data_prep.py]
-data/processed/ (train/val/test splits + data.yaml)
-    ↓ [baseline.py]          [train.py]
-outputs/baseline/          models/train/weights/best.pt
-    ↓                          ↓
-outputs/evaluation/  ←───────┘
-    ↓
-outputs/analysis/
-    ↓
-streamlit_app/app.py (demo)
 ```
 
 ---
