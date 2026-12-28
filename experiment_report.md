@@ -1,10 +1,7 @@
 # Experiment Report: Indian Traffic Intelligence
 
 **Project:** Vehicle and Pedestrian Detection in Indian Road Traffic  
-**Track:** Computer Vision for Indian Traffic — VISTA Lab, IISc  
 **Author:** Tushyen Gotmare  
-**Status:** Portfolio project (implementation complete, results measured)  
-**Date:** December 2026
 
 ---
 
