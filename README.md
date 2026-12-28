@@ -1,6 +1,6 @@
 # Indian Traffic Intelligence: Vehicle Detection
 
-> A computer vision pipeline for detecting and classifying vehicles in Indian road traffic images using YOLOv8n. Built as a research-oriented portfolio project for the **Computer Vision for Indian Traffic** internship track at **VISTA Lab, IISc**.
+> A computer vision pipeline for detecting and classifying vehicles in Indian road traffic images using YOLOv8n.
 
 [![Python](https://img.shields.io/badge/Python-3.12+-blue.svg)](https://python.org)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.4+-orange.svg)](https://pytorch.org)
@@ -77,7 +77,6 @@ This project quantifies how fine-tuning a lightweight YOLOv8n model on Indian tr
 
 - Build a complete, reproducible CV pipeline suitable for academic review
 - Demonstrate practical skills in PyTorch, YOLO, dataset preparation, and model evaluation
-- Create a portfolio-ready project aligned with the IISc VISTA Lab internship track
 - Operate within hardware constraints (8 GB RAM laptop, no dedicated GPU, free tools only)
 
 ---
