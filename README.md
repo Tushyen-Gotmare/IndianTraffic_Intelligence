@@ -434,7 +434,7 @@ The **Indian Traffic Detection v2** dataset is licensed under **CC BY 4.0** — 
 ##  Author
 
 **Tushyen Gotmare** — Early-career ML Engineer  
-Portfolio project for IISc VISTA Lab Computer Vision for Indian Traffic internship track
+
 
 ---
 
